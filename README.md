@@ -21,6 +21,7 @@ C++ LeetCode solutions, organized by topic.
 | [0049-group-anagrams](https://github.com/adityasah15/neetcode-150/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/adityasah15/neetcode-150/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/adityasah15/neetcode-150/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/adityasah15/neetcode-150/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/adityasah15/neetcode-150/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/adityasah15/neetcode-150/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/adityasah15/neetcode-150/tree/master/0075-sort-colors) |
@@ -99,6 +100,7 @@ C++ LeetCode solutions, organized by topic.
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityasah15/neetcode-150/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/adityasah15/neetcode-150/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/adityasah15/neetcode-150/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/adityasah15/neetcode-150/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/adityasah15/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/adityasah15/neetcode-150/tree/master/0131-palindrome-partitioning) |
@@ -249,6 +251,7 @@ C++ LeetCode solutions, organized by topic.
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/adityasah15/neetcode-150/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/adityasah15/neetcode-150/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/adityasah15/neetcode-150/tree/master/0860-lemonade-change) |
