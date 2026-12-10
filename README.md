@@ -44,6 +44,7 @@ C++ LeetCode solutions, organized by topic.
 | [0287-find-the-duplicate-number](https://github.com/adityasah15/neetcode-150/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/adityasah15/neetcode-150/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/adityasah15/neetcode-150/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 | [0491-non-decreasing-subsequences](https://github.com/adityasah15/neetcode-150/tree/master/0491-non-decreasing-subsequences) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adityasah15/neetcode-150/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/adityasah15/neetcode-150/tree/master/0628-maximum-product-of-three-numbers) |
@@ -69,6 +70,7 @@ C++ LeetCode solutions, organized by topic.
 | [0189-rotate-array](https://github.com/adityasah15/neetcode-150/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/adityasah15/neetcode-150/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/adityasah15/neetcode-150/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/adityasah15/neetcode-150/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/adityasah15/neetcode-150/tree/master/0876-middle-of-the-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/adityasah15/neetcode-150/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -85,6 +87,7 @@ C++ LeetCode solutions, organized by topic.
 | [0229-majority-element-ii](https://github.com/adityasah15/neetcode-150/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/adityasah15/neetcode-150/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/adityasah15/neetcode-150/tree/master/0347-top-k-frequent-elements) |
+| [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/adityasah15/neetcode-150/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/adityasah15/neetcode-150/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adityasah15/neetcode-150/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -246,6 +249,7 @@ C++ LeetCode solutions, organized by topic.
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/adityasah15/neetcode-150/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 ## Linked List
 |  |
 | ------- |
@@ -345,4 +349,8 @@ C++ LeetCode solutions, organized by topic.
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/adityasah15/neetcode-150/tree/master/0877-stone-game) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/adityasah15/neetcode-150/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
